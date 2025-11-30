@@ -1,0 +1,17 @@
+spring:
+  application.name: taxi-service-operations
+  datasource:
+    url: jdbc:h2:file:./taxi-db
+    driverClassName: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+
+axon:
+  axonserver:
+    enabled: false
+  serializer:
+    general: jackson
